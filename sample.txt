@@ -1,0 +1,1 @@
+This project is a chatbot using LangChain, FAISS, and OpenAI. It helps answer questions from documents.
